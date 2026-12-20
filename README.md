@@ -2,7 +2,7 @@
 Supermarket customers in Google Colab: KNN classification, K-Means clustering &amp; simple recommendations on a tiny 12-customer fictional dataset. 
 # Supermarket Customers — KNN, K-Means & Recommendations
 
-Beginner Google Colab exercise: classify a new customer with KNN, discover groups with K-Means, and suggest products with Nearest Neighbours.
+ classify a new customer with KNN, discover groups with K-Means, and suggest products with Nearest Neighbours.
 
 
 
